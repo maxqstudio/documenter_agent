@@ -11,6 +11,7 @@ Gunakan skill ini setelah storyboard dan aset siap di `project/episodes/<slug>/e
 
 1. **Cek Kamus Pelafalan (`lexicon`) & Generate VO**:
    - Uji kata rawan salah baca (singkatan seperti `GPS`, `ETLE`, `DPR`, `HP-nya`, nama daerah, angka/tahun) dengan `node engine/doc_agent.mjs lexicon test "..."`.
+   - **Pastikan tanda baca (`.`, `,`, `?`) pada teks TTS rapi** agar jeda napas terdengar natural, dan **pertahankan tanda baca tersebut di takarir/subtitle** (pecah takarir di batas frasa atau tanda baca, jangan membuang titik/koma dari word-boundary TTS).
    - Tambahkan perbaikan pelafalan lewat `node engine/doc_agent.mjs lexicon "kata" "pelafalan"`. Ejaan fonetis hanya dipakai untuk audio TTS; subtitle tetap memakai ejaan baku dari naskah yang disetujui.
    - Jalankan `node engine/doc_agent.mjs vo "<slug>"` untuk menghasilkan audio per babak dan timing kata/frasa.
    - Jika memakai rekaman VO manusia dari pengguna, simpan di `project/episodes/<slug>/assets/vo/` dan sinkronkan durasi di `episode.json`.
