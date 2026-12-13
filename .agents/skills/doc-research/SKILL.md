@@ -14,7 +14,8 @@ Gunakan skill ini untuk memastikan cerita yang dipilih **layak fakta** dan **lay
 
 ## Langkah Kerja
 
-1. **Saring Kesesuaian Editorial**:
+1. **Saring Kesesuaian Editorial & Anti-Duplikasi**:
+   - **Wajib periksa indeks proyek terlebih dahulu** (`project/index.csv` atau `node engine/doc_agent.mjs episode list`) agar tidak mengusulkan atau menggarap topik yang sudah pernah diproduksi.
    - Fokus pada kisah nyata, profil tokoh, sejarah, human interest, budaya, atau berita *evergreen* (masih relevan berbulan-bulan kemudian).
    - Hindari breaking news sesaat kecuali diambil sudut dokumenter/latar belakangnya yang tahan lama.
 2. **Verifikasi 5W1H & Sumber Independen**:

@@ -23,6 +23,7 @@ Gunakan skill ini setelah riset (`doc-research`) selesai dan fakta serta keterse
 ## Prinsip Penulisan untuk Telinga
 
 - Gunakan **kalimat sekali napas** (pendek–sedang, ritme lisan, bukan gaya artikel koran).
+- **Atur titik (`.`), koma (`,`), dan tanda tanya (`?`) dengan rapi untuk TTS**: pecah kalimat panjang menjadi klausa yang jelas agar suara TTS bernapas dan memberi jeda alami, bukan terbaca datar tanpa jeda.
 - Sesuaikan diksi dan sapaan dengan **persona kanal** di `project/project.json`.
 - Sisakan jeda pada momen penting agar visual, kutipan, atau suasana sempat "bernapas".
 - Atribusikan secara eksplisit jika suatu detail berasal dari penuturan narasumber tunggal atau belum terkonfirmasi penuh.
