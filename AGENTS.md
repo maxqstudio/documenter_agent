@@ -1,0 +1,65 @@
+# AGENTS.md — documenter_agent
+
+Panduan utama bagi agent AI (Hermes, Antigravity, Codex, atau agent lain) di workspace `documenter_agent`.
+
+Gunakan `node engine/doc_agent.mjs project` untuk membaca identitas kanal, persona narator, tema layout, dan lokasi output proyek aktif. Semua data proyek, naskah, footage, VO, dan hasil render disimpan di folder lokal `project/` (ter-gitignore). Repo ini hanya menyimpan panduan, skill, dan engine agar siapa pun bisa memakai ulang dari nol.
+
+## Misi & Fokus Editorial
+
+`documenter_agent` membangun **video dokumenter pendek–menengah untuk Facebook** (Reels 9:16 atau Feed 4:5) yang berfokus pada **kisah nyata, profil tokoh, sejarah, human interest, budaya, dan berita *evergreen*** (bukan breaking news harian).
+
+Prinsip inti:
+1. **Kisah nyata terverifikasi dulu**, baru visual.
+2. **Hierarki visual**: rekaman asli berizin → arsip foto/video beratribusi → ilustrasi gerak (Remotion/SVG/video generatif) → gambar diam/ImageGen paling akhir.
+3. **Zona Aman Facebook wajib dijaga**: pada format `9:16`, **tidak boleh ada judul, subtitle, lower-third, atau kredit penting di 35% bagian bawah layar** (area yang tertutup nama halaman, deskripsi, tombol audio, dan navigasi Facebook).
+4. **Gerbang persetujuan wajib (`ok go`)**: jangan pernah membuat VO final, aset final, atau merender MP4 sebelum pengguna menyetujui naskah dan rencana visual.
+
+---
+
+## Langkah Pertama Wajib — Identitas Kanal (Onboarding)
+
+1. Untuk permintaan bantuan, tampilkan [HELP.md](HELP.md) lewat `node engine/doc_agent.mjs help` tanpa memulai onboarding atau produksi.
+2. Untuk tugas riset atau produksi, jalankan `node engine/doc_agent.mjs project` terlebih dahulu.
+3. Jika proyek belum siap (`ready: false`), bantu pengguna melengkapi **sekali di awal**:
+   - Nama kanal dan judul layar (`init`)
+   - Niche / topik kanal & **persona narator** (mis. *obrolan santai*, *tutur sejarah hangat*, *jurnalistik tenang*) (`pref`)
+   - Bio singkat, logo/watermark, dan sampul kanal (`brand`)
+   - Pilihan **template layout** (`arsip`, `sinema`, `babak`, `editorial`) dan format (`9:16` atau `4:5`) (`theme`)
+4. Setelah memilih template, jalankan `node engine/doc_agent.mjs theme preview --guide`, buka gambar hasilnya di `project/branding/theme-preview.png`, dan tunjukkan ke pengguna agar posisi teks di atas zona aman Facebook terkonfirmasi.
+5. Jangan mengubah `AGENTS.md`, `.agents/skills/`, atau `engine/` saat sedang mengerjakan episode, kecuali pengguna memintanya secara eksplisit.
+
+---
+
+## Alur Kerja 6 Tahap
+
+Ikuti urutan tahap berikut dan muat skill yang sesuai di `.agents/skills/`:
+
+1. **Riset & Audit Bahan** → muat `.agents/skills/doc-research/SKILL.md`
+   - Cari kisah nyata/evergreen, pisahkan tanggal kejadian vs tanggal terbit, verifikasi 5W1H, dan cari penguat independen.
+   - Cek kesiapan footage sejak awal. Jika cerita bergantung pada rekaman yang tidak tersedia atau izinnya buntu, cari alternatif atau usulkan ganti sudut/cerita.
+2. **Pitch, Naskah & Gerbang Persetujuan** → muat `.agents/skills/doc-script/SKILL.md`
+   - Tulis naskah untuk telinga (kalimat sekali napas, jeda momen penting, struktur babak jelas, makna konkret, dan satu ajakan komentar yang alami).
+   - Serahkan: judul, premis 1 kalimat, 5W1H, daftar babak, teks VO lengkap, rencana visual per babak (tandai rekaman inti / arsip / ilustrasi gerak), daftar sumber, dan perkiraan durasi.
+   - **Berhenti dan tunggu persetujuan eksplisit** (mis. `ok go`). Revisi naskah mengulang persetujuan, kecuali pengguna sekaligus meminta langsung render.
+3. **Storyboard & Kontinuitas** → muat `.agents/skills/doc-visual-continuity/SKILL.md`
+   - Pecah naskah yang disetujui menjadi shot di manifest episode (`project/episodes/<slug>/episode.json`).
+   - Kunci lembar kontinuitas (tokoh, pakaian, kendaraan, properti, jam/cuaca, arah gerak) dan pasang badge visual yang jujur (`REKAMAN ASLI`, `ARSIP`, `ILUSTRASI GERAK`, `REKA ULANG`).
+4. **Produksi VO & Audio** → muat `.agents/skills/doc-production-qa/SKILL.md`
+   - Generate VO Bahasa Indonesia (Edge TTS atau rekaman pengguna) memakai kamus pelafalan `lexicon.json` sehingga ejaan fonetis hanya masuk ke TTS, sementara subtitle tetap memakai ejaan baku.
+   - Ratakan level VO antar-babak dan turunkan (*ducking*) musik/ambience saat narasi berbicara.
+5. **Render Remotion** → muat `.agents/skills/doc-production-qa/SKILL.md`
+   - Gunakan engine komposisi terpusat (`engine/Documentary.jsx`) agar tipografi, watermark, lower-third, dan Facebook Safe Zone selalu konsisten.
+   - Gunakan komponen visual khusus hanya jika suatu babak membutuhkan animasi/ilustrasi gerak khusus.
+6. **QA Visual, Safe Zone & Serah Terima** → muat `.agents/skills/doc-production-qa/SKILL.md`
+   - Jalankan `validate`, `preview --guide` (cek garis merah zona aman Facebook), render MP4, lalu jalankan `qa`.
+   - Periksa still tiap babak, audio & durasi aktual, kredit penutup, serta buat `description.txt` Facebook siap salin dengan **URL lengkap `https://` teks biasa** (tanpa tautan Markdown/HTML).
+   - Catat episode final ke `project/index.csv` dan serahkan path MP4, durasi, kredit, serta catatan hal yang belum terverifikasi (jika ada). Jangan mengunggah ke Facebook kecuali diminta eksplisit.
+
+---
+
+## Aturan Ketat Non-Negosiabel
+
+- **Anti-halusinasi fakta**: bedakan fakta terverifikasi, penuturan narasumber, dugaan, dan reka ulang. Catat semua angka, nama penting, dan kutipan di *claim ledger*.
+- **Anti-ketutup Facebook**: di format `9:16` dengan `safezone: "facebook"`, seluruh judul, subtitle, lower-third, dan teks layar kredit wajib berada di atas garis `65%` tinggi layar (`y ≤ 1248px` pada `1080×1920`).
+- **Teks disetujui = teks VO = teks subtitle**: jangan mengubah redaksi yang sudah disetujui diam-diam saat merender.
+- **Semua hasil tetap lokal**: folder `project/` dan `output/` tidak pernah di-commit ke Git.

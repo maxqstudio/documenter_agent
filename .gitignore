@@ -1,0 +1,47 @@
+# Data proyek, episode, dan hasil render lokal (jangan ikut masuk repo)
+/project/
+/projects/
+/output/
+/branding/
+/episode-*/
+/kabar-*/
+/.setup/
+Indeks-Proyek-Episode.csv
+
+# Media & audio hasil unduhan atau render
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.srt
+*.vtt
+
+# Dependensi & lingkungan lokal
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.remotion/
+.cache/
+
+# Konfigurasi sensitif & agen lokal
+.env
+.env.*
+!.env.example
+.hermes/
+.ollama/
+.npmrc
+*.key
+*.pem
+*.pfx
+*.p12
+*.log
+cookies*.txt
+cookies*.json
+credentials*.json
+secrets.*
+*.local.*
