@@ -18,7 +18,7 @@ Gunakan skill ini setelah riset (`doc-research`) selesai dan fakta serta keterse
 2. **Pengenalan Tokoh & Konteks**: kenalkan siapa tokohnya, pekerjaannya, lokasi, dan waktunya saat pertama muncul. Terangkan istilah lokal/teknis lewat kejadian konkret.
 3. **Babak Perkembangan (2–5 babak)**: rangkai situasi → keputusan tokoh → tindakan → akibat secara kronologis atau tematik. Beri jembatan transisi yang mulus antar-babak.
 4. **Penutup & Makna Konkret**: simpulkan dampak nyata dari kisah tanpa mengulang pesan atau memaksakan drama/kesedihan.
-5. **Satu Ajakan Komentar Alami**: ajukan satu pertanyaan yang mudah dijawab dari pengalaman pribadi penonton (relevan dengan topik, bukan "jangan lupa like dan subscribe").
+5. **Satu Ajakan Komentar Alami**: ajukan satu pertanyaan yang mudah dijawab dari pengalaman pribadi penonton (relevan dengan topik, bukan "jangan lupa like dan subscribe"), dan tutup dengan ajakan interaksi seperti *"Ceritakan di kolom komentar ya."*
 
 ## Prinsip Penulisan untuk Telinga
 
