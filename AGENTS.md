@@ -102,18 +102,21 @@ Gaya baku produksi dokumenter untuk menjaga keterbacaan di layar ponsel dan kons
 
 Jika produksi menargetkan **YouTube `16:9` (`1920 × 1080`)**:
 
-1. **Full-Bleed Sinematik (Dilarang Tata Letak Dashboard AI)**:
+1. **Format Seri Baku (`8 Kendaraan/Kisah Unik per Kawasan/Tema`)**:
+   - Gunakan pola baku di tiap episode: **Prolog (overview peta kawasan) → 8 Babak berurutan secara geografis/tematis (diawali kamera terbang antar-koordinat di peta Natural Earth) → Epilog & Kredit**.
+   - Pilih kawasan atau tema yang belum terpakai di `youtube/Indeks-YouTube.csv` (mis. Indonesia, Asia, Afrika, Amerika Latin & Karibia, Timur Tengah, dll.), serta selaraskan judul seri dan thumbnail 3-panel kolase (`8 Kendaraan Rakyat / Paling Unik di <Kawasan>`). Jika stok episode yang tersedia di kawasan itu kurang dari `8`, riset topik baru terverifikasi beserta aset visual berizinnya terlebih dahulu sebelum mengajukan rencana ke pengguna.
+2. **Full-Bleed Sinematik (Dilarang Tata Letak Dashboard AI)**:
    - Foto arsip dan rekaman video harus mengisi `100%` layar dengan gerak kamera halus (*Ken Burns*), transisi bersih, dan gradasi tepi (*vignette*) yang menyatu.
    - Dilarang mengurung footage dalam kotak UI ber-border, panel samping permanen, progress bar aplikasi, kapsul badge berlebihan, atau teks teknis seperti `16:9` di watermark.
    - Watermark cukup logo dan nama kanal yang halus di sudut; lower-third babak dan takarir `16:9` tampil bersih tanpa bingkai kotak kaku.
-2. **Peta Geografis Asli (Dilarang Poligon Kasar & SVG Kartun)**:
+3. **Peta Geografis Asli (Dilarang Poligon Kasar & SVG Kartun)**:
    - Gunakan peta geografis nyata berizin (misal peta vektor Natural Earth / relief Wikimedia Commons) dengan titik koordinat lintang-bujur akurat serta animasi rute/kamera meluncur saat Prolog, Epilog, atau transisi antar-kota. Dilarang menggambar ulang pulau dengan segienam kasar atau mengganti footage dengan vektor kendaraan/hewan sederhana.
-3. **Ritme Shot Hidup & Narasi Mengalir**:
+4. **Ritme Shot Hidup & Narasi Mengalir**:
    - Padukan klip video berizin, arsip foto berbeda, dan *cut-in* detail agar tiap visual berganti setiap `5–8` detik.
    - Saat menggabungkan beberapa kisah, jembatani antar-babak secara tematis/geografis dan sisakan **satu** ajakan komentar alami di penutup video (tanpa CTA berulang di tiap babak).
-4. **Basis Data YouTube (`youtube/Indeks-YouTube.csv`)**:
+5. **Basis Data YouTube (`youtube/Indeks-YouTube.csv`)**:
    - Catat setiap episode/kompilasi YouTube beserta daftar episode sumber agar tidak terjadi pengulangan tema atau materi, serta perbarui indeks proyek utama.
-5. **Paket Siap Upload Langsung di Folder `remotion/out/`**:
+6. **Paket Siap Upload Langsung di Folder `remotion/out/`**:
    - Setiap build YouTube selesai, langsung hasilkan ketiga berkas ini di dalam folder `remotion/out/`:
      1. **Video MP4 (`1920 × 1080`)** siap unggah.
      2. **Thumbnail (`1280 × 720` JPG < 2 MB)** bergaya seragam: kolase 3 panel foto arsip asli berizin dengan pemisah tipis gelap, gradasi gelap di separuh bawah, garis aksen vertikal `#df9a4e` di kiri, kicker huruf kapital `#df9a4e`, dan judul besar 2 baris serif tebal `#f6f1e4` berbayangan tegas (sisakan ruang kanan bawah untuk label durasi YouTube).
