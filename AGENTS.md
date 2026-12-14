@@ -52,7 +52,7 @@ Ikuti urutan tahap berikut dan muat skill yang sesuai di `.agents/skills/`:
    - Gunakan komponen visual khusus hanya jika suatu babak membutuhkan animasi/ilustrasi gerak khusus.
 6. **QA Visual, Safe Zone & Serah Terima** → muat `.agents/skills/doc-production-qa/SKILL.md`
    - Jalankan `validate`, `preview --guide` (cek garis merah zona aman Facebook), render MP4, lalu jalankan `qa`.
-   - Periksa still tiap babak, audio & durasi aktual, kredit penutup, serta buat `description.txt` Facebook siap salin dengan **URL lengkap `https://` teks biasa** (tanpa tautan Markdown/HTML).
+   - Periksa still tiap babak, audio & durasi aktual, kredit penutup, buat `description.txt` / `Caption-Facebook.txt` siap salin dengan **URL lengkap `https://` teks biasa** (tanpa tautan Markdown/HTML), dan sertakan salinannya langsung di dalam folder `remotion/out/` berdampingan dengan MP4 final.
    - Catat episode final ke `project/index.csv` dan serahkan path MP4, durasi, kredit, serta catatan hal yang belum terverifikasi (jika ada). Jangan mengunggah ke Facebook kecuali diminta eksplisit.
 
 ---
@@ -88,9 +88,11 @@ Gaya baku produksi dokumenter untuk menjaga keterbacaan di layar ponsel dan kons
   - **35% area bawah layar dibiarkan gelap bersih** agar tidak bertabrakan dengan nama halaman, deskripsi, audio bar, dan navigasi Facebook. Takarir dan progress bar diberi margin kanan ekstra agar aman dari tombol Like/Komentar/Bagikan.
 - **Tipografi & Palet Hangat Dokumenter**:
   - Latar gelap hangat (mis. `#172824` / `#14231f`), judul babak memakai **serif tebal** (`Georgia` / `Merriweather`), tag lokasi/tahun huruf kapital berjarak (`#d7df9b` / aksen hangat), dan takarir dalam kotak gelap kontras tinggi (`#08110ef0`) dengan sudut membulat.
-- **Ritme Visual Hibrida**:
-  - Padukan **foto/video arsip nyata berizin** (diberi gerak halus *Ken Burns* pan/zoom + *film grain* tipis) dengan **ilustrasi gerak SVG/Remotion khusus** (peta rute, anatomi kendaraan, perbandingan zaman, atau adegan perjalanan) untuk menutup celah adegan tanpa bergantung pada gambar AI statis.
-  - Pasang label visual jujur di pojok kiri atas stage (`ARSIP FOTO · LOKASI`, `ILUSTRASI GERAK · TAHUN`) dan kredit singkat di bawah garis progres.
+- **Ritme Visual & Standar Anti-Slop**:
+  - **Dilarang membuat video terasa seperti slideshow `2–3` foto diam yang diulang-ulang.** Padukan **rekaman video nyata berizin**, **peta geografis asli** (Natural Earth / Wikimedia) dengan animasi kamera terbang/rute, serta beragam arsip foto berpotongan hidup (`4–7` detik per visual).
+  - Tampilkan stage visual secara **full-bleed horizontal** di dalam zona aman dengan gradasi *vignette* lembut, bukan kotak UI ber-border kaku.
+  - **Dilarang keras overlay meta & elemen AI-slop:** jangan menampilkan tulisan meta **`PENUTUP`**, **`AJAKAN KOMENTAR`**, **`LANGKAH 01/02/03`**, **`Titik Awal Kisah`**, atau nama kanal sebagai tag lokasi babak; ajakan komentar cukup diucapkan VO dan tampil di takarir/deskripsi. Dilarang pula membuat kartu daftar poin (*bullet card*), grafik persentase rekaan, atau vektor lingkaran-garis kendaraan/manusia.
+  - Pasang label tempat/sumber seperlunya secara ringkas dan jujur di sudut (mis. `Peta · Natural Earth`, `Rekaman VOA · Dakar`, `Arsip foto · Penulis`) serta kredit singkat di bawah garis progres.
 - **TTS, Tanda Baca & Takarir**:
   - Gunakan kalimat sekali napas dengan **titik (`.`), koma (`,`), dan tanda tanya (`?`) yang rapi** agar jeda napas TTS (`id-ID-ArdiNeural`, tempo sedikit tenang) terdengar natural.
   - **Pertahankan tanda baca asli** pada takarir dan pecah takarir di batas frasa atau tanda baca (~3–7 kata per tampil), bukan memotong kata mentah tanpa tanda baca.
