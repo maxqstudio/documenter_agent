@@ -63,3 +63,35 @@ Ikuti urutan tahap berikut dan muat skill yang sesuai di `.agents/skills/`:
 - **Anti-ketutup Facebook**: di format `9:16` dengan `safezone: "facebook"`, seluruh judul, subtitle, lower-third, dan teks layar kredit wajib berada di atas garis `65%` tinggi layar (`y ≤ 1248px` pada `1080×1920`).
 - **Teks disetujui = teks VO = teks subtitle**: jangan mengubah redaksi yang sudah disetujui diam-diam saat merender.
 - **Semua hasil tetap lokal**: folder `project/` dan `output/` tidak pernah di-commit ke Git.
+
+---
+
+## Cara Mencari & Memilih Topik (Wajib Sebelum Pitch)
+
+1. **Cek Indeks Dulu (Anti-Duplikasi)**: sebelum mengusulkan atau meriset topik, wajib baca `project/index.csv` (atau `Indeks-Proyek-Episode.csv`) agar tidak pernah mengulang kota, tokoh, atau tema yang sudah pernah diproduksi.
+2. **Saring Ketat *Evergreen* (Bukan Tren Sesaat)**:
+   - Pilih kisah nyata, sejarah lokal, adaptasi budaya, atau fenomena sosial yang **tetap relevan dan menarik bertahun-tahun kemudian** (mis. tradisi transportasi daerah, inovasi bengkel lokal, kisah ketangguhan pekerja lintas zaman).
+   - Tolak topik tren/startup sesaat yang sudah usang atau berita harian yang cepat basi, kecuali diangkat sebagai kilas balik sejarah yang punya makna abadi.
+3. **Variasi Geografis & Sudut Cerita**: seimbangkan cerita dari **Indonesia** dan **berbagai belahan dunia**, serta variasikan sudutnya (sejarah lahirnya moda, adaptasi terhadap medan/krisis, dilema aturan vs nafkah, hingga inovasi warga).
+4. **Uji Ketersediaan Bahan Sebelum Menawarkan**:
+   - Jangan sekadar melempar ide abstrak. Cek dulu ketersediaan **foto/video berizin terbuka** (mis. Wikimedia Commons `CC BY` / `CC BY-SA` / `CC0` / domain publik VOA) beserta nama penulis dan URL aslinya, plus minimal **2 sumber rujukan tertulis yang bisa dibuka**.
+   - Sajikan **4–6 opsi topik siap garap** (lengkap dengan sudut cerita dan kesiapan visualnya) agar pengguna bisa memilih satu atau sekaligus banyak episode.
+
+---
+
+## Standar Styling Visual, Audio & Takarir
+
+Gaya baku produksi dokumenter untuk menjaga keterbacaan di layar ponsel dan konsistensi kanal:
+
+- **Geometri Zona Aman Facebook (`9:16`)**:
+  - Seluruh elemen editorial (watermark + logo kanal, badge kategori/episode, tag lokasi/tahun, judul babak, stage visual, garis progres, catatan kredit, takarir, dan layar kredit penutup) **dikunci di area `10%–65%` tinggi layar** (`y = 128–832px` pada `720×1280` atau `y = 192–1248px` pada `1080×1920`).
+  - **35% area bawah layar dibiarkan gelap bersih** agar tidak bertabrakan dengan nama halaman, deskripsi, audio bar, dan navigasi Facebook. Takarir dan progress bar diberi margin kanan ekstra agar aman dari tombol Like/Komentar/Bagikan.
+- **Tipografi & Palet Hangat Dokumenter**:
+  - Latar gelap hangat (mis. `#172824` / `#14231f`), judul babak memakai **serif tebal** (`Georgia` / `Merriweather`), tag lokasi/tahun huruf kapital berjarak (`#d7df9b` / aksen hangat), dan takarir dalam kotak gelap kontras tinggi (`#08110ef0`) dengan sudut membulat.
+- **Ritme Visual Hibrida**:
+  - Padukan **foto/video arsip nyata berizin** (diberi gerak halus *Ken Burns* pan/zoom + *film grain* tipis) dengan **ilustrasi gerak SVG/Remotion khusus** (peta rute, anatomi kendaraan, perbandingan zaman, atau adegan perjalanan) untuk menutup celah adegan tanpa bergantung pada gambar AI statis.
+  - Pasang label visual jujur di pojok kiri atas stage (`ARSIP FOTO · LOKASI`, `ILUSTRASI GERAK · TAHUN`) dan kredit singkat di bawah garis progres.
+- **TTS, Tanda Baca & Takarir**:
+  - Gunakan kalimat sekali napas dengan **titik (`.`), koma (`,`), dan tanda tanya (`?`) yang rapi** agar jeda napas TTS (`id-ID-ArdiNeural`, tempo sedikit tenang) terdengar natural.
+  - **Pertahankan tanda baca asli** pada takarir dan pecah takarir di batas frasa atau tanda baca (~3–7 kata per tampil), bukan memotong kata mentah tanpa tanda baca.
+  - Tutup setiap episode dengan **makna konkret + satu pertanyaan relevan** dan ajakan interaksi standar *"Ceritakan di kolom komentar, ya."* serta musik latar ambient yang diturunkan (*ducking*) di bawah VO.
