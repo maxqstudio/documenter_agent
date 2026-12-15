@@ -24,12 +24,11 @@ Gunakan skill ini untuk memastikan cerita yang dipilih **layak fakta** dan **lay
    - Untuk tarif, aturan, status layanan, atau kondisi lokasi saat ini, verifikasi informasi terbaru atau tulis tanggal terakhir yang terkonfirmasi.
    - Bedakan dengan tegas: **fakta terverifikasi**, **penuturan narasumber**, **dugaan**, dan **reka ulang**. Jangan menamai orang di dalam klip sebelum identitasnya terkonfirmasi oleh liputan.
 3. **Audit Kesiapan Visual (Sejak Awal)**:
-   - Terapkan hierarki visual:
-     1. **Rekaman asli berizin** (lokal, arsip publik/CC, atau kanal resmi yang jelas status pakainya)
-     2. **Arsip foto/video beratribusi** (wawancara, liputan lama, dokumentasi instansi)
-     3. **Ilustrasi gerak** (animasi Remotion/SVG atau video generatif untuk mengisi adegan yang tidak ada rekamannya)
-     4. **Gambar diam / ImageGen** (pilihan terakhir, hanya jika tidak ada opsi lebih baik)
-   - Uji tautan atau file lokal sejak tahap riset. **Jika cerita mengangkat tokoh nyata bernama, utamakan *real footage* atau foto asli tokohnya yang berizin jelas** — jangan mengganti tokohnya dengan stok jalanan generik atau foto orang lain dari kota berbeda. **Jika *real footage* susah didapat lisensinya**, rancang pembuatan **animasi / ilustrasi gerak reka ulangnya sendiri** untuk momen kunci cerita agar tokohnya tetap hidup tanpa melanggar hak cipta. Jika cerita tidak memiliki konflik/klimaks yang kuat, sarankan ganti sudut atau ganti cerita.
+   - Terapkan hierarki visual ketat berdasarkan keamanan izin & lisensi:
+     1. **Rekaman asli (*real footage*) yang memiliki hak izin *publish* dan lisensi aman** (Domain Publik, VOA PD, CC BY/CC BY-SA sesuai syarat, atau izin resmi tertulis)
+     2. **Foto asli berizin dan berlisensi aman** (jika *real footage* berizin tidak didapat)
+     3. **Animasi / ilustrasi gerak reka ulang buatan sendiri** (wajib dibuat jika video maupun foto asli tidak ada izin atau tidak punya lisensi aman)
+   - Uji tautan atau file lokal sejak tahap riset. **Dilarang memakai klip/foto berita tanpa izin *publish* untuk tayangan final**, dan jangan mengganti tokohnya dengan stok jalanan generik atau foto orang lain dari kota berbeda. Jika tanpa izin/lisensi yang aman, rancang segmen **animasi sinematik sendiri** atau sarankan ganti cerita bila tidak memiliki konflik/klimaks yang kuat.
    - Tolak bahan arsip/film jadul anonim yang tidak jelas tokoh, lokasi, maupun faedahnya terhadap benang merah cerita.
 4. **Catat Ledger Riset**:
    - Buat folder episode: `node engine/doc_agent.mjs episode new "<slug>" "<Judul>"`.
