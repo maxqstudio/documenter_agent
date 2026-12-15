@@ -14,10 +14,10 @@ Gunakan skill ini setelah riset (`doc-research`) selesai dan fakta serta keterse
 
 ## Struktur Naskah Dokumenter
 
-1. **Hook / Inti Cerita (1 kalimat pembuka)**: langsung membawa penonton ke inti konflik, keunikan, atau momen penentu tanpa basa-basi klise.
-2. **Pengenalan Tokoh & Konteks**: kenalkan siapa tokohnya, pekerjaannya, lokasi, dan waktunya saat pertama muncul. Terangkan istilah lokal/teknis lewat kejadian konkret.
-3. **Babak Perkembangan (2–5 babak)**: rangkai situasi → keputusan tokoh → tindakan → akibat secara kronologis atau tematik. Beri jembatan transisi yang mulus antar-babak.
-4. **Penutup & Makna Konkret**: simpulkan dampak nyata dari kisah tanpa mengulang pesan atau memaksakan drama/kesedihan.
+1. **Hook / Inti Konflik (1 kalimat pembuka)**: langsung membawa penonton ke inti ketegangan, ancaman, atau momen penentu tanpa basa-basi klise atau definisi kamus.
+2. **Pengenalan Tokoh & Pertaruhan**: kenalkan siapa tokohnya, pekerjaannya, lokasi, waktunya, dan apa yang sedang ia pertaruhkan. Jadwalkan *real footage*/foto asli tokohnya tampil di layar — atau siapkan segmen **animasi/reka ulang gerak khusus** apabila *real footage* terkendala lisensi.
+3. **Babak Perkembangan → Titik Balik & Klimaks (2–5 babak / per segmen kompilasi)**: bangun eskalasi dari situasi awal → hambatan/krisis nyata → **momen klimaks atau keputusan penentu tokoh** → akibat/dampak. Dilarang menulis naskah datar ala ensiklopedia/brosur wisata tanpa klimaks, dan dilarang memasukkan segmen tempelan yang tidak melayani arah cerita utama.
+4. **Penutup & Makna Konkret**: simpulkan perubahan nyata yang dialami tokoh setelah melewati klimaks, tanpa mengulang pesan atau memaksakan kesedihan.
 5. **Satu Ajakan Komentar Alami**: ajukan satu pertanyaan yang mudah dijawab dari pengalaman pribadi penonton (relevan dengan topik, bukan "jangan lupa like dan subscribe"), dan tutup dengan ajakan interaksi seperti *"Ceritakan di kolom komentar ya."*
 
 ## Prinsip Penulisan untuk Telinga

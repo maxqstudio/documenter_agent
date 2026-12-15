@@ -62,6 +62,8 @@ Ikuti urutan tahap berikut dan muat skill yang sesuai di `.agents/skills/`:
 - **Anti-halusinasi fakta**: bedakan fakta terverifikasi, penuturan narasumber, dugaan, dan reka ulang. Catat semua angka, nama penting, dan kutipan di *claim ledger*.
 - **Anti-ketutup Facebook**: di format `9:16` dengan `safezone: "facebook"`, seluruh judul, subtitle, lower-third, dan teks layar kredit wajib berada di atas garis `65%` tinggi layar (`y ≤ 1248px` pada `1080×1920`).
 - **Teks disetujui = teks VO = teks subtitle**: jangan mengubah redaksi yang sudah disetujui diam-diam saat merender.
+- **Wajib Punya Konflik & Klimaks (Bukan Ensiklopedia Datar):** Setiap episode dan tiap babak kompilasi wajib memiliki *story arc* yang jelas: *hook & pertaruhan* → *rintangan/dilema* → **titik balik & klimaks** → *resolusi*. Dilarang menulis narasi datar ala ensiklopedia/brosur wisata yang hanya memaparkan definisi, tahun, dan ciri fisik tanpa ketegangan cerita.
+- **Wajib Tampilkan *Real Footage*/Foto Asli Tokoh — atau Buatkan Animasinya Sendiri:** Jika cerita mengangkat tokoh nyata bernama atau peristiwa spesifik, utamakan rekaman/foto asli tokoh atau kejadian tersebut dengan atribusi sumber. Dilarang mengganti tokohnya dengan stok jalanan generik atau foto orang asing dari lokasi lain; saat mengadaptasi episode tunggal ke kompilasi YouTube, bawa serta *real footage* berizin dari episode sumbernya. **Jika *real footage* tokoh atau kejadian penting susah didapat lisensinya**, buatkan **animasi/ilustrasi gerak reka ulang sendiri secara khusus dan sinematik** (diberi label jujur `Ilustrasi gerak` / `Reka ulang`, bukan vektor kotak/lingkaran-garis kasar). Jika cerita tetap tidak punya daya tarik atau klimaks, ganti topiknya.
 - **Semua hasil tetap lokal**: folder `project/` dan `output/` tidak pernah di-commit ke Git.
 
 ---
@@ -104,9 +106,11 @@ Gaya baku produksi dokumenter untuk menjaga keterbacaan di layar ponsel dan kons
 
 Jika produksi menargetkan **YouTube `16:9` (`1920 × 1080`)**:
 
-1. **Format Seri Baku (`8 Kendaraan/Kisah Unik per Kawasan/Tema`)**:
-   - Gunakan pola baku di tiap episode: **Prolog (overview peta kawasan) → 8 Babak berurutan secara geografis/tematis (diawali kamera terbang antar-koordinat di peta Natural Earth) → Epilog & Kredit**.
-   - Pilih kawasan atau tema yang belum terpakai di `youtube/Indeks-YouTube.csv` (mis. Indonesia, Asia, Afrika, Amerika Latin & Karibia, Timur Tengah, dll.), serta selaraskan judul seri dan thumbnail 3-panel kolase (`8 Kendaraan Rakyat / Paling Unik di <Kawasan>`). Jika stok episode yang tersedia di kawasan itu kurang dari `8`, riset topik baru terverifikasi beserta aset visual berizinnya terlebih dahulu sebelum mengajukan rencana ke pengguna.
+1. **Format Seri Baku & Benang Merah Tajam (`8 Kisah per Kawasan/Tema`)**:
+   - Gunakan pola baku di tiap episode: **Prolog (overview peta kawasan & premis jelas) → 8 Babak berurutan secara geografis/tematis (diawali kamera terbang antar-koordinat di peta Natural Earth) → Epilog & Kredit**.
+   - Pilih kawasan atau tema yang belum terpakai di `youtube/Indeks-YouTube.csv` (mis. Indonesia, Asia, Afrika, Amerika Latin & Karibia, Timur Tengah, dll.) dengan **arah cerita dan benang merah yang jelas**, serta selaraskan judul seri dan thumbnail 3-panel kolase.
+   - **Tolak Klip Tempelan Tanpa Faedah:** Dilarang menyisipkan film arsip jadul anonim atau topik acak tanpa konflik/klimaks hanya untuk menggenapkan `8` babak. Jika kisah lokal yang benar-benar kuat dan seragam arahnya kurang dari `8`, riset topik baru terverifikasi yang memiliki **klimaks cerita** dan ***real footage*/foto asli tokohnya** sebelum mengajukan rencana ke pengguna.
+   - **Bawa *Real Footage* Tokoh atau Buat Animasinya Sendiri:** Jangan menggantikan cuplikan asli tokoh di episode sumber dengan stok acak di versi kompilasi YouTube; jika *real footage* tokoh/momen penting terhambat lisensi, buatkan animasi/reka ulang geraknya sendiri secara sinematik di Remotion.
 2. **Full-Bleed Sinematik (Dilarang Tata Letak Dashboard AI)**:
    - Foto arsip dan rekaman video harus mengisi `100%` layar dengan gerak kamera halus (*Ken Burns*), transisi bersih, dan gradasi tepi (*vignette*) yang menyatu.
    - Dilarang mengurung footage dalam kotak UI ber-border, panel samping permanen, progress bar aplikasi, kapsul badge berlebihan, atau teks teknis seperti `16:9` di watermark.
