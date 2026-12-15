@@ -29,7 +29,8 @@ Gunakan skill ini untuk memastikan cerita yang dipilih **layak fakta** dan **lay
      2. **Arsip foto/video beratribusi** (wawancara, liputan lama, dokumentasi instansi)
      3. **Ilustrasi gerak** (animasi Remotion/SVG atau video generatif untuk mengisi adegan yang tidak ada rekamannya)
      4. **Gambar diam / ImageGen** (pilihan terakhir, hanya jika tidak ada opsi lebih baik)
-   - Uji tautan atau file lokal sejak tahap riset. Jika cerita bergantung penuh pada footage ber-watermark/terkunci tanpa alternatif layak, sarankan ganti sudut atau ganti cerita.
+   - Uji tautan atau file lokal sejak tahap riset. **Jika cerita mengangkat tokoh nyata bernama, utamakan *real footage* atau foto asli tokohnya yang berizin jelas** — jangan mengganti tokohnya dengan stok jalanan generik atau foto orang lain dari kota berbeda. **Jika *real footage* susah didapat lisensinya**, rancang pembuatan **animasi / ilustrasi gerak reka ulangnya sendiri** untuk momen kunci cerita agar tokohnya tetap hidup tanpa melanggar hak cipta. Jika cerita tidak memiliki konflik/klimaks yang kuat, sarankan ganti sudut atau ganti cerita.
+   - Tolak bahan arsip/film jadul anonim yang tidak jelas tokoh, lokasi, maupun faedahnya terhadap benang merah cerita.
 4. **Catat Ledger Riset**:
    - Buat folder episode: `node engine/doc_agent.mjs episode new "<slug>" "<Judul>"`.
    - Catat klaim utama (angka, tanggal, kutipan, nama) memakai `node engine/doc_agent.mjs claim add "<slug>" "<klaim>" "<URL>"`.
