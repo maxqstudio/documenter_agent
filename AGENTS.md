@@ -117,9 +117,10 @@ Jika produksi menargetkan **YouTube `16:9` (`1920 × 1080`)**:
    - Watermark cukup logo dan nama kanal yang halus di sudut; lower-third babak dan takarir `16:9` tampil bersih tanpa bingkai kotak kaku.
 3. **Peta Geografis Asli (Dilarang Poligon Kasar & SVG Kartun)**:
    - Gunakan peta geografis nyata berizin (misal peta vektor Natural Earth / relief Wikimedia Commons) dengan titik koordinat lintang-bujur akurat serta animasi rute/kamera meluncur saat Prolog, Epilog, atau transisi antar-kota. Dilarang menggambar ulang pulau dengan segienam kasar atau mengganti footage dengan vektor kendaraan/hewan sederhana.
-4. **Ritme Shot Hidup & Narasi Mengalir**:
-   - Padukan klip video berizin, arsip foto berbeda, dan *cut-in* detail agar tiap visual berganti setiap `5–8` detik.
-   - Saat menggabungkan beberapa kisah, jembatani antar-babak secara tematis/geografis dan sisakan **satu** ajakan komentar alami di penutup video (tanpa CTA berulang di tiap babak).
+4. **Durasi Minimum (`8–12 Menit`), Ritme Shot Hidup & Takarir Rapi**:
+   - **Jangan pernah membuat kompilasi YouTube 8 babak terlalu singkat (`4–6 menit`).** Targetkan **`8–12 menit` total** (`~60–85 detik` per babak ditambah Prolog & Epilog `~40–60 detik`) agar setiap cerita punya ruang bernapas untuk membangun situasi, tokoh/latar, konflik, klimaks, dan dampak secara utuh — bukan memadatkan semua fakta dalam beberapa kalimat cepat.
+   - Padukan klip video berizin, arsip foto berbeda, dan *cut-in* detail agar tiap visual berganti setiap `5–8` detik (`~7–10` shot per babak).
+   - Saat menggabungkan beberapa kisah, jembatani antar-babak secara tematis/geografis, pertahankan tanda titik/koma/tanya pada takarir (pulihkan dari naskah asli bila token TTS menghilangkan tanda baca), dan sisakan **satu** ajakan komentar alami di penutup video (tanpa CTA berulang di tiap babak).
 5. **Basis Data YouTube (`youtube/Indeks-YouTube.csv`)**:
    - Catat setiap episode/kompilasi YouTube beserta daftar episode sumber agar tidak terjadi pengulangan tema atau materi, serta perbarui indeks proyek utama.
 6. **Paket Siap Upload Langsung di Folder `remotion/out/`**:
